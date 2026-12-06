@@ -1,11 +1,11 @@
 {
-  "version": "3.5.6",
+  "version": "3.5.7",
   "min": "3.0.0",
   "published": "2026-12-06",
-  "notes": "更新改「快更」：只下 300KB 左右的代码包，几秒装好自动重启（以前要下 107MB）\n下载会自动测速挑最快的加速通道，整包也改成分段并发，慢通道不再干等\n更新框里会显示实时下载速度\n修上版拼图放大导出后切格坐标、导出图多 1px 的问题",
-  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.6/Photopartner-3.5.6-mac.zip",
-  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.6/Photopartner-3.5.6-win64.zip",
-  "code": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.6/Photopartner-3.5.6-code.zip",
-  "notice": "3.5.6 已上线：以后更新只下几百 KB，点「立即更新」几秒就好。",
-  "notice_id": "3.5.6"
+  "notes": "更新改「快更」：只下 300KB 代码包，1～3 秒装好自动重启（以前要下 107MB）\n下载前自动测速，挑最快的加速通道；整包也支持分段并发，慢通道不再干等\n更新框实时显示下载速度（MB/s）\n修上一版代码包更新后版本号不刷新的问题",
+  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.7/Photopartner-3.5.7-mac.zip",
+  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.7/Photopartner-3.5.7-win64.zip",
+  "code": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.7/Photopartner-3.5.7-code.zip",
+  "notice": "3.5.7 已上线：这次装完，以后更新都只下几百 KB，点一下几秒就好。",
+  "notice_id": "3.5.7"
 }
