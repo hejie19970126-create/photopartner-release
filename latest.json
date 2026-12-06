@@ -1,10 +1,10 @@
 {
-  "version": "3.5.1",
+  "version": "3.5.2",
   "min": "3.0.0",
   "published": "2026-12-06",
-  "notes": "修了发版后的一个坑：以前只从一个 CDN 节点查更新，刚发版时可能几小时内查不到新版；现在同时查多个节点，取版本最高的那份。聊天页签照旧：一键装服务端 → 复制邀请地址给同事/手机即可。",
-  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.1/Photopartner-3.5.1-mac.zip",
-  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.1/Photopartner-3.5.1-win64.zip",
-  "notice": "新版 3.5.1：更新检查更稳了，发版后能立刻收到。聊天页签在「聊天」里，先装服务端再复制邀请地址。",
-  "notice_id": "3.5.1"
+  "notes": "1. 更新检查再加固：同时读 GitHub 直连加速通道和多家 CDN，取版本最高的那份，发版后立刻能收到新版\\n2. 聊天页签：本机一键装 VoceChat 服务端，复制邀请地址给同事/手机即可开聊；也有「填地址」连远程服务器",
+  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.2/Photopartner-3.5.2-mac.zip",
+  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.2/Photopartner-3.5.2-win64.zip",
+  "notice": "新版 3.5.2：聊天功能已上线，在「聊天」页签点一键安装，再复制邀请地址发给同事或手机。更新检查也更快了。",
+  "notice_id": "3.5.2"
 }
