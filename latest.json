@@ -1,10 +1,10 @@
 {
-  "version": "3.5.3",
+  "version": "3.5.4",
   "min": "3.0.0",
   "published": "2026-12-06",
-  "notes": "1. 更新改成一点即装：点右上角「有新版本」→「立即更新」，自动下载（走国内加速通道，不用开浏览器）、自动解压、自动替换、自动重启，激活状态和监听列表都不会丢\n2. 更新包里带了进度条和速度提示，慢网也能看到在下\n3. 聊天页签：一键装 VoceChat 服务端 / 或填已有服务器地址",
-  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.3/Photopartner-3.5.3-mac.zip",
-  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.3/Photopartner-3.5.3-win64.zip",
-  "notice": "新版 3.5.3：更新可以一键搞定了，点「立即更新」等它自己重启就行。",
-  "notice_id": "3.5.3"
+  "notes": "1. 更新更省事：开机查到新版本会直接弹出更新框，点「立即更新」就自动下载、安装、重启，不用再去浏览器\n2. 下载走国内加速通道，带进度条\n3. 装完自动清理临时文件，不占硬盘\n4. 聊天页签（VoceChat）不变：一键装服务端，或填已有服务器地址",
+  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.4/Photopartner-3.5.4-mac.zip",
+  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.4/Photopartner-3.5.4-win64.zip",
+  "notice": "新版 3.5.4：更新一键搞定，弹出来点「立即更新」，等它自己重启就行。",
+  "notice_id": "3.5.4"
 }
