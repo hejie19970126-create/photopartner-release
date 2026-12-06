@@ -1,11 +1,11 @@
 {
-  "version": "3.5.9",
+  "version": "3.6.0",
   "min": "3.0.0",
   "published": "2026-12-06",
-  "notes": "拆出来的照片只有 5MB 的根因找到了：质量默认只有 96%，而相机原片是 98% 以上、还带 4:4:4。实测同一张 4640×6960 的真实人像片：q96 只能出 6.8MB，q99 出 12.7MB，q100 出 26MB。所以把默认质量从 96% 提到 99%，并在「压缩」里加了实时预估：拖动质量滑块就显示「单张约 xx MB」，按当前规格的单格像素算。想跟原片差不多大小就停在 99%；文件还不够就拉到 100（会翻一倍，约 26MB/张）。另外提醒一句：4拼1 的单格最多 4334×6500（28MP），比原片 32MP 少 13%，这是像素蛋糕 1.4 亿像素上限压出来的；真要 1:1 不缩水就用 2拼1。",
-  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.9/Photopartner-3.5.9-mac.zip",
-  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.9/Photopartner-3.5.9-win64.zip",
-  "code": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.9/Photopartner-3.5.9-code.zip",
-  "notice": "3.5.9：默认质量 96%→99%，拆出来的单张从 5MB 提到 13MB 左右；压缩面板实时预估单张 MB。",
-  "notice_id": "3.5.9"
+  "notes": "照片列表现在可以删了，而且只删软件里的、原文件一个字节都不动：每张缩略图左上角有个红色 ×（鼠标移上去就出现，20px 大按钮，带提示「从软件移除（原文件不动）」），点一下立刻移出并弹出「已从软件移除 1 张（原文件没动）」；要批量清就给缩略图按 ⌘ 或 ⇧ 点一下，标记成蓝色「待移除」，工具条出现红色「移出选中 N」，一次清一批。「清空」还是整组清掉，同样不碰磁盘。",
+  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.6.0/Photopartner-3.6.0-mac.zip",
+  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.6.0/Photopartner-3.6.0-win64.zip",
+  "code": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.6.0/Photopartner-3.6.0-code.zip",
+  "notice": "3.6.0：缩略图左上角 × 可移除照片（原文件不动），⌘/⇧ 多选后用「移出选中」批量删。",
+  "notice_id": "3.6.0"
 }
