@@ -1,10 +1,11 @@
 {
-  "version": "3.5.5",
+  "version": "3.5.6",
   "min": "3.0.0",
   "published": "2026-12-06",
-  "notes": "拼图新增「输出尺寸」：标准 / 加大25% / 加大50% / 跟随原片，拆出来的单张像素可以跟原片一样大\n画布上限放宽到单边 2 万像素、总面积 2.4 亿像素，4拼1 单张最高 60MP（超了自动等比收窄并提示）\nJPEG 质量默认 0.96，拆分出来的单张 MB 明显变大\n修放大导出时切格坐标不同步、导出图多 1px 的老问题",
-  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.5/Photopartner-3.5.5-mac.zip",
-  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.5/Photopartner-3.5.5-win64.zip",
-  "notice": "3.5.5 已上线：拼图可以选「跟随原片」出大图，拆出来的单张像素和 MB 都跟原片接近，记得配合质量 96 以上。点「立即更新」就行。",
-  "notice_id": "3.5.5"
+  "notes": "更新改「快更」：只下 300KB 左右的代码包，几秒装好自动重启（以前要下 107MB）\n下载会自动测速挑最快的加速通道，整包也改成分段并发，慢通道不再干等\n更新框里会显示实时下载速度\n修上版拼图放大导出后切格坐标、导出图多 1px 的问题",
+  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.6/Photopartner-3.5.6-mac.zip",
+  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.6/Photopartner-3.5.6-win64.zip",
+  "code": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.6/Photopartner-3.5.6-code.zip",
+  "notice": "3.5.6 已上线：以后更新只下几百 KB，点「立即更新」几秒就好。",
+  "notice_id": "3.5.6"
 }
