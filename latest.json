@@ -1,10 +1,10 @@
 {
-  "version": "3.4.1",
+  "version": "3.5.0",
   "min": "3.0.0",
   "published": "2026-12-06",
-  "notes": "1. 「找客户」页签支持一键安装找人模块（自动下载解压，不用装 Python）\n2. 找客户页签在没装模块的机器上会直接提示安装，不再空白\n3. 修复大文件下载被 60 秒超时截断的问题\n4. 找人模块独立打包：macOS 231MB / Windows 245MB",
-  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.4.1/Photopartner-3.4.1-mac.zip",
-  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.4.1/Photopartner-3.4.1-win64.zip",
-  "notice": "新版 3.4.1：找客户功能可以一键安装了。装了找人模块的机器，在「找客户」页签点一下就能用。",
-  "notice_id": "3.4.1"
+  "notes": "新增「聊天」页签：软件里就能开工作室内部聊天（基于 VoceChat）。第一次点「一键安装聊天服务」自动装好并启动，顶栏「复制邀请地址」发给同事，手机连同一个 WiFi 打开就能聊，也能装 VoceChat App。已经有服务器的，点「填地址」直连。Mac 版支持本机服务端，Windows 版可连远程地址。",
+  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.0/Photopartner-3.5.0-mac.zip",
+  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.0/Photopartner-3.5.0-win64.zip",
+  "notice": "新版 3.5.0：加了「聊天」页签，可以直接在软件里聊。点「一键安装聊天服务」，再用顶栏「复制邀请地址」把地址发给同事或手机。",
+  "notice_id": "3.5.0"
 }
