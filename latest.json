@@ -1,10 +1,10 @@
 {
-  "version": "3.4.0",
+  "version": "3.4.1",
   "min": "3.0.0",
   "published": "2026-12-06",
-  "notes": "1. 新增「找客户」页签：接上人脸找客户，拖一张照片就知道是哪位客户、哪一场（需本机装有找人模块，没有则自动隐藏该页签）\n2. 卡密支持绑定客户电脑，一码一机（3.3.1 起）\n3. 新增远程公告横幅（3.3.1 起）\n4. 主界面布局改为弹性布局，窗口拉高拉低不再错位",
-  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.4.0/Photopartner-3.4.0-mac.zip",
-  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.4.0/Photopartner-3.4.0-win64.zip",
-  "notice": "新版 3.4.0 已发布：多了「找客户」页签（装了找人模块才显示）。卡密现在能绑定客户电脑，一码一机。",
-  "notice_id": "3.4.0"
+  "notes": "1. 「找客户」页签支持一键安装找人模块（自动下载解压，不用装 Python）\n2. 找客户页签在没装模块的机器上会直接提示安装，不再空白\n3. 修复大文件下载被 60 秒超时截断的问题\n4. 找人模块独立打包：macOS 231MB / Windows 245MB",
+  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.4.1/Photopartner-3.4.1-mac.zip",
+  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.4.1/Photopartner-3.4.1-win64.zip",
+  "notice": "新版 3.4.1：找客户功能可以一键安装了。装了找人模块的机器，在「找客户」页签点一下就能用。",
+  "notice_id": "3.4.1"
 }
