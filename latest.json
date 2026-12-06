@@ -1,10 +1,10 @@
 {
-  "version": "3.5.4",
+  "version": "3.5.5",
   "min": "3.0.0",
   "published": "2026-12-06",
-  "notes": "1. 更新更省事：开机查到新版本会直接弹出更新框，点「立即更新」就自动下载、安装、重启，不用再去浏览器\n2. 下载走国内加速通道，带进度条\n3. 装完自动清理临时文件，不占硬盘\n4. 聊天页签（VoceChat）不变：一键装服务端，或填已有服务器地址",
-  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.4/Photopartner-3.5.4-mac.zip",
-  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.4/Photopartner-3.5.4-win64.zip",
-  "notice": "新版 3.5.4：更新一键搞定，弹出来点「立即更新」，等它自己重启就行。",
-  "notice_id": "3.5.4"
+  "notes": "拼图新增「输出尺寸」：标准 / 加大25% / 加大50% / 跟随原片，拆出来的单张像素可以跟原片一样大\n画布上限放宽到单边 2 万像素、总面积 2.4 亿像素，4拼1 单张最高 60MP（超了自动等比收窄并提示）\nJPEG 质量默认 0.96，拆分出来的单张 MB 明显变大\n修放大导出时切格坐标不同步、导出图多 1px 的老问题",
+  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.5/Photopartner-3.5.5-mac.zip",
+  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.5/Photopartner-3.5.5-win64.zip",
+  "notice": "3.5.5 已上线：拼图可以选「跟随原片」出大图，拆出来的单张像素和 MB 都跟原片接近，记得配合质量 96 以上。点「立即更新」就行。",
+  "notice_id": "3.5.5"
 }
