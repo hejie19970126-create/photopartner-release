@@ -1,8 +1,10 @@
 {
-  "version": "3.3.0",
+  "version": "3.3.1",
   "min": "3.0.0",
   "published": "2026-12-06",
-  "notes": "1. 新增「检查更新」，右上角版本号点一下即可查新版\n2. 试用倒计时改为秒级，从第一次打开开始扣\n3. 激活弹窗换成新版设计，二维码可直接点开放大",
-  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.3.0/Photopartner-3.3.0-mac.zip",
-  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.3.0/Photopartner-3.3.0-win64.zip"
+  "notes": "1. 卡密支持绑定客户电脑（一码一机），换机自动失效，激活窗口可一键复制设备 ID\n2. 新增远程公告横幅，发版时填的公告会在客户软件顶部显示\n3. 修复若干细节",
+  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.3.1/Photopartner-3.3.1-mac.zip",
+  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.3.1/Photopartner-3.3.1-win64.zip",
+  "notice": "新版 3.3.1：激活码现在可以绑定客户电脑，一码一机，别人拿到也用不了。建议尽快更新。",
+  "notice_id": "3.3.1"
 }
