@@ -1,0 +1,8 @@
+{
+  "version": "3.3.0",
+  "min": "3.0.0",
+  "published": "2026-12-06",
+  "notes": "1. 新增「检查更新」，右上角版本号点一下即可查新版\n2. 试用倒计时改为秒级，从第一次打开开始扣\n3. 激活弹窗换成新版设计，二维码可直接点开放大",
+  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.3.0/Photopartner-3.3.0-mac.zip",
+  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.3.0/Photopartner-3.3.0-win64.zip"
+}
