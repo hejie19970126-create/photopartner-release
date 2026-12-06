@@ -1,10 +1,10 @@
 {
-  "version": "3.5.0",
+  "version": "3.5.1",
   "min": "3.0.0",
   "published": "2026-12-06",
-  "notes": "新增「聊天」页签：软件里就能开工作室内部聊天（基于 VoceChat）。第一次点「一键安装聊天服务」自动装好并启动，顶栏「复制邀请地址」发给同事，手机连同一个 WiFi 打开就能聊，也能装 VoceChat App。已经有服务器的，点「填地址」直连。Mac 版支持本机服务端，Windows 版可连远程地址。",
-  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.0/Photopartner-3.5.0-mac.zip",
-  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.0/Photopartner-3.5.0-win64.zip",
-  "notice": "新版 3.5.0：加了「聊天」页签，可以直接在软件里聊。点「一键安装聊天服务」，再用顶栏「复制邀请地址」把地址发给同事或手机。",
-  "notice_id": "3.5.0"
+  "notes": "修了发版后的一个坑：以前只从一个 CDN 节点查更新，刚发版时可能几小时内查不到新版；现在同时查多个节点，取版本最高的那份。聊天页签照旧：一键装服务端 → 复制邀请地址给同事/手机即可。",
+  "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.1/Photopartner-3.5.1-mac.zip",
+  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.5.1/Photopartner-3.5.1-win64.zip",
+  "notice": "新版 3.5.1：更新检查更稳了，发版后能立刻收到。聊天页签在「聊天」里，先装服务端再复制邀请地址。",
+  "notice_id": "3.5.1"
 }
