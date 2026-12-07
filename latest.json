@@ -4,7 +4,7 @@
   "published": "2026-12-07",
   "notes": "1. CMYK 曲线新增命名预设：调好的整套曲线可保存命名，下次下拉直接套用；支持同名覆盖、删除，本机持久化。\n2. 竖拍照片自动按相机 EXIF 方向转正，不再横躺显示。\n3. 照片导入兜底：拖入/粘贴拿不到路径时走字节上传，主窗口提取真实路径中转载入。\n4. 曲线拖拽加固：抓取控制点加指针捕获、放大命中区，拖出曲线框不脱手、更好抓。\n5. 修复蒙版预览被刷新冲掉、整体/分区曲线分组写入错位导致拖曲线画面不变色的问题。",
   "mac": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.7.0/Photopartner-3.7.0-mac.zip",
-  "win": "",
+  "win": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.7.0/Photopartner-3.7.0-win64.zip",
   "code": "https://github.com/hejie19970126-create/photopartner-release/releases/download/v3.7.0/Photopartner-3.7.0-code.zip",
   "notice": "3.7.0：CMYK 曲线可存命名预设直接套用；竖拍自动转正；拖入/粘贴导入兜底；曲线拖拽更跟手。",
   "notice_id": "3.7.0"
